@@ -1,0 +1,1 @@
+reserved, quiet, outgoing, homebody, programmer, nerd, gamer, active, problem solver, calculated, random, easy going, baker, timely, enthusiastic,  
